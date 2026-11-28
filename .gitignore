@@ -1,0 +1,18 @@
+# Build outputs
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# MinHook build trees
+minhook/build/
+minhook/minhook/build/
+
+# IDE and temporary files
+.vs/
+.vscode/
+*.tmp
+*.log
